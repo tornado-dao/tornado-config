@@ -1,4 +1,4 @@
-const etherToWei = (valueInEther) => valueInEther.toSTring() + "000000000000000000";
+const etherToWei = (valueInEther) => valueInEther.toString() + "000000000000000000";
 
 module.exports = {
     torn: {

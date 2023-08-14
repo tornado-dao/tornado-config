@@ -2,7 +2,10 @@
     "name": "@tornado/tornado-config",
     "version": "1.0.8",
     "main": "config.js",
-    "repository": "https://git.tornado.ws/tornado-packages/tornado-config.git",
+    "repository": {
+        "type": "git",
+        "url": "https://git.tornado.ws/tornado-packages/tornado-config.git"
+    },
     "author": "Tornado Cash Team",
     "license": "MIT",
     "keywords": [
