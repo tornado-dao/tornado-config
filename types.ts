@@ -1,45 +1,22 @@
-export const torn: Torn;
-export const governance: Address;
-export const governanceImpl: Address;
-export const voucher: Voucher;
-export const miningV2: Mining;
-export const rewardSwap: RewardSwap;
-export const tornadoTrees: TornadoTrees;
-export const tornadoProxy: Address;
-export const tornadoProxyLight: Address;
-export const rewardVerifier: Address;
-export const treeUpdateVerifier: Address;
-export const withdrawVerifier: Address;
-export const poseidonHasher2: Address;
-export const poseidonHasher3: Address;
-export const feeManager: Address;
-export const tornadoStakingRewards: Address;
-export const relayerRegistry: Address;
-export const tornadoRouter: Address;
-export const instanceRegistry: Address;
-export const deployer: Address;
-export const vesting: Vesting;
-export const instances: Instances;
-
-export type availableChainIds = 1 | 5 | 10 | 56 | 100 | 137 | 42161 | 43114;
-export type availableTokens = "eth" | "dai" | "cdai" | "usdc" | "usdt" | "wbtc" | "xdai" | "matic" | "avax" | "bnb";
+export type AvailableChainIds = 1 | 5 | 10 | 56 | 100 | 137 | 42161 | 43114;
+export type AvailableTokenSymbols = "eth" | "dai" | "cdai" | "usdc" | "usdt" | "wbtc" | "xdai" | "matic" | "avax" | "bnb";
 
 export type Address = {
     address: string;
 };
 
 export type Instances = {
-    [chainId in availableChainIds]: ChainInstance;
+    [chainId in AvailableChainIds]: ChainInstance;
 };
 
 export type ChainInstance = {
-    [token in availableTokens]?: TokenInstance;
+    [token in AvailableTokenSymbols]?: TokenInstance;
 };
 
 export type TokenInstance = {
     instanceAddress: InstanceAddress;
     tokenAddress?: string;
-    symbol: string;
+    symbol: AvailableTokenSymbols;
     decimals: number;
 };
 
@@ -73,7 +50,7 @@ export type RewardSwap = Address & {
 };
 
 export type Torn = Address & {
-    cap: string;
+    capitalization: string;
     pausePeriod: number;
     distribution: { [key: string]: Distribution };
 };

@@ -4,7 +4,7 @@ Technical information about all Tornado Cash contracts, token distribution and E
 
 ### Requirements
 
-Node 12 or higher. This package doesn't have any build dependencies, but has type declarations file
+Node 12 or higher. This package doesn't have any other build dependencies.
 
 ### Licence
 
