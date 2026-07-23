@@ -1,5 +1,8 @@
 export type AvailableChainIds = 1 | 5 | 10 | 56 | 100 | 137 | 42161 | 43114;
 export type AvailableTokenSymbols = "eth" | "dai" | "cdai" | "usdc" | "usdt" | "wbtc" | "xdai" | "matic" | "avax" | "bnb";
+// Ticker shown to clients (e.g. relayers' /status endpoint). Distinct from
+// AvailableTokenSymbols, which is the internal identifier (key of Instances).
+export type TokenSymbol = "ETH" | "DAI" | "cDAI" | "USDC" | "USDT" | "WBTC" | "xDAI" | "MATIC" | "AVAX" | "BNB";
 
 export type Address = {
     address: string;
@@ -16,7 +19,7 @@ export type ChainInstance = {
 export type TokenInstance = {
     instanceAddress: InstanceAddress;
     tokenAddress?: string;
-    symbol: AvailableTokenSymbols;
+    symbol: TokenSymbol;
     decimals: number;
 };
 
